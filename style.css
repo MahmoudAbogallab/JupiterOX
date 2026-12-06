@@ -84,3 +84,10 @@ html[lang=ur] nav a,html[lang=ur] .btn,html[lang=ur] .nav select{font-family:"No
 @media(prefers-reduced-motion:reduce){.term div{opacity:1;animation:none}}
 .six{row-gap:52px;padding-bottom:30px}
 @media(max-width:900px){.sx{grid-template-columns:1fr}}
+.pwbox{margin:0 auto 44px}
+.pw{display:inline-flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-inline-start:4px solid var(--red);border-radius:12px;padding:14px 22px;box-shadow:0 8px 24px #2a2a2e12}
+.pw .pl{color:var(--grey);font-size:15px;font-weight:500}
+.pw code{direction:ltr;font:700 26px ui-monospace,Consolas,monospace;letter-spacing:.16em;color:var(--dark);user-select:all}
+.pwn{color:var(--grey);font-size:15px;margin:12px auto 0;max-width:36em}
+.pw button{border:0;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.file{display:flex;flex-direction:column}.file .btn{margin-top:auto;align-self:flex-start}
