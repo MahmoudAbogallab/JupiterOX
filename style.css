@@ -91,3 +91,32 @@ html[lang=ur] nav a,html[lang=ur] .btn,html[lang=ur] .nav select{font-family:"No
 .pwn{color:var(--grey);font-size:15px;margin:12px auto 0;max-width:36em}
 .pw button{border:0;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
 .file{display:flex;flex-direction:column}.file .btn{margin-top:auto;align-self:flex-start}
+
+.w.wide{max-width:1400px}.mx{grid-template-columns:250px 1fr;gap:44px}
+.cap{margin-top:14px;font-size:15px;color:var(--grey);border-inline-start:3px solid var(--red);padding-inline-start:14px}
+.mb{display:flex;gap:12px;align-items:baseline}.mb span{font:600 12px ui-monospace,Consolas,monospace;color:var(--red);min-width:20px}.mb.on span{color:#fff;opacity:.7}
+.shot{margin:4px 0 30px;border:1px solid var(--line);background:#EEEBE3}.shot .bar{height:36px}
+.zb{display:block;width:100%;padding:0;border:0;background:#EEEBE3;cursor:zoom-in;direction:ltr}.zb img{display:block;width:100%;height:auto}
+.wd{font-size:14px;color:var(--red);margin-bottom:6px;font-weight:700}.expl{font-size:19px;line-height:1.85;max-width:44em;margin-bottom:30px}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:10px;padding-top:24px;border-top:1px solid var(--line)}
+.nv{background:none;border:1px solid var(--line);border-radius:30px;padding:10px 22px;font:inherit;font-size:15px;cursor:pointer;color:var(--dark)}.nv:hover{border-color:var(--dark)}
+.lb{position:fixed;inset:0;background:#141418e8;z-index:99;display:grid;place-items:center;padding:24px;cursor:zoom-out}.lb img{max-width:96vw;max-height:94vh;border-radius:8px;box-shadow:0 20px 80px #000a;background:#EEEBE3}
+@media(max-width:900px){.mx aside{max-height:none}}
+.files.one{grid-template-columns:minmax(0,600px);justify-content:center}
+
+/* live demo */
+.pills{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;margin-bottom:6px;scrollbar-width:thin}
+.pill{flex:0 0 auto;display:flex;gap:9px;align-items:baseline;background:#fff;border:1px solid var(--line);border-radius:30px;padding:8px 18px;font:inherit;font-size:14.5px;color:var(--dark);cursor:pointer;white-space:nowrap}
+.pill span{font:600 11px ui-monospace,Consolas,monospace;color:var(--red)}.pill:hover{border-color:var(--dark)}.pill.on{background:var(--dark);border-color:var(--dark);color:#fff;font-weight:600}.pill.on span{color:#fff;opacity:.7}
+.demo{border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 30px 70px #2a2a2e24;background:#EEEBE3;direction:ltr}
+.demo-bar{display:flex;align-items:center;gap:10px;height:44px;background:var(--dark);color:#d4d4d8;padding:0 16px;font-size:13px}
+.demo-bar i{width:11px;height:11px;border-radius:50%;background:var(--red)}.demo-bar b{font-weight:600;letter-spacing:.02em}.demo-bar .sp{flex:1}
+.demo-bar button,.demo-bar a{background:none;border:1px solid #ffffff40;color:#e8e8ea;border-radius:20px;padding:5px 14px;font:inherit;font-size:12.5px;cursor:pointer}.demo-bar button:hover,.demo-bar a:hover{border-color:#fff}
+#jxf{display:block;width:100%;height:min(86vh,880px);min-height:640px;border:0;background:#EEEBE3}
+.info{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;padding:44px 0 90px;align-items:start}
+.info small{color:var(--red);font-weight:700}.info h2{font-size:clamp(26px,3vw,40px);margin:6px 0 10px;text-align:start}.info .lead{font-size:19px;color:var(--grey);margin-bottom:14px}.info .expl{font-size:18px;line-height:1.85;max-width:40em}
+.info .ch{font-size:14px;color:var(--red);font-weight:700;margin-bottom:12px}.info .chips{margin:0}
+.live{position:relative;display:block;border-radius:14px;overflow:hidden;box-shadow:0 30px 70px #2a2a2e2e;border:1px solid var(--line);background:#EEEBE3;direction:ltr;cursor:pointer}
+.live iframe{position:absolute;left:0;top:0;width:1280px;height:800px;border:0;transform-origin:0 0;pointer-events:none}
+.live-cta{position:absolute;right:16px;bottom:16px;background:var(--red);color:#fff;padding:11px 24px;border-radius:30px;font-weight:600;font-size:16px;box-shadow:0 10px 24px #0004;transition:background .2s}.live:hover .live-cta{background:var(--red2)}
+@media(max-width:900px){.info{grid-template-columns:1fr;gap:28px}#jxf{min-height:560px}}
